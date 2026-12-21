@@ -1,5 +1,14 @@
 # Change Log
 
+## v1.13.11
+
+- Terminal (iOS): Vite 6 and other tools that use esbuild-wasm start again in the built-in runtime instead of aborting with "newosproc: not implemented".
+- Editor (iOS): the keyboard trackpad moves the cursor and selects text in canvas mode.
+- Editor (iOS): text can be dropped in from other apps, and a long press drags the selection out to them.
+- Search: typing a new query clears the previous match selection, so search no longer sticks on the old match or skips the match under the cursor, including while a regex is briefly invalid.
+- Android: picking several files in a file picker opened by a plugin or the in-app browser keeps all of them instead of only one.
+- Translations: updated Bahasa Indonesia (id-id).
+
 ## v1.13.8
 
 - Cursor controller: a new quick tools knob for moving the caret precisely by dragging, with settings to configure it. Its settings are disabled while quick tools are off.
